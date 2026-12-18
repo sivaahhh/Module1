@@ -1,4 +1,6 @@
 # 🧮 Datatypes-Complex Number Creation in Python
+# Name: Siva Sakthi A
+# Reg No:212224223005
 
 ## 🎯 Aim
 To write a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
@@ -12,8 +14,22 @@ To write a Python program that reads two integers, creates a complex number usin
 6. Print the imaginary part of `x` using `x.imag`.
 
 ## 💻 Program
-Add Code Here
+a = int(input("Enter real part: "))
+b = int(input("Enter imaginary part: "))
+
+x = complex(a, b)
+
+print("Complex number:", x)
+print("Real part:", x.real)
+print("Imaginary part:", x.imag)
 
 ## Output
+Enter real part: 3
+Enter imaginary part: 4
+Complex number: (3+4j)
+Real part: 3.0
+Imaginary part: 4.0
 
 ## Result
+Thus, the Python program to read two integers, create a complex number, and print its real and imaginary parts was successfully executed.
+
